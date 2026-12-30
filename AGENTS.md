@@ -96,4 +96,4 @@ web/                         — i2cmapper.html, _menu.html
 - Реестр компонентов: `../../INVENTORY.md`
 
 > Если модуль читается вне дерева ядра (standalone), корневые документы доступны в
-> репозитории ядра avr-fota.
+> репозитории ядра EspModular-Core.
